@@ -20,7 +20,8 @@ Repositorio de la versión estática inicial de https://vivalacolifata.org.
 - `en/index.html` — versión en inglés
 - `fr/index.html` — versión en francés
 - `assets/css/site.css` — hoja única del sitio (ver abajo)
-- `assets/fonts/`, `assets/img/` — fuente de íconos del tema y fondo del pie, usados desde `site.css`
+- `assets/fonts/`, `assets/img/` — fuente de íconos del tema, fondo del pie e íconos de la página (192 px y apple-touch de 180 px)
+- `favicon.ico` — favicon de 16 y 32 px en la raíz, donde lo buscan los navegadores por defecto
 - `wp-content/themes/lalita/js/` — scripts del menú, accesibilidad, volver arriba y estado del stream
 - `wp-content/uploads/` — imágenes (WebP) y logo; se conservan las rutas originales porque `og:image` apunta al logo
 - `robots.txt`, `sitemap.xml`
@@ -52,8 +53,8 @@ la señal pública responde como audio de Radio La Colifata.
 - Google Fonts se pide en una sola hoja, solo con lo que se renderiza: Roboto 400, Roboto Slab 400/600/900 y Rubik 400/700/900.
 - Las imágenes del contenido se sirven en WebP. Los botones son WebP sin pérdida; la foto tiene variantes de 300, 768 y 1080 px.
 - Peso de la portada (sin el iframe de SoundCloud ni el stream): 17 pedidos y ~310 KB en escritorio, frente a 29 pedidos y ~520 KB del snapshot original.
+- Los íconos usan la "Co" del logo (la C amarilla con la o roja) sobre fondo blanco, recortada y limpiada de `cropped-vivalacolifata_logo.png`, que sigue siendo la imagen de `og:image`. Ese logo es de baja resolución (337×149): si aparece un original vectorial o más grande, conviene regenerar los íconos desde ahí.
 
 ## Próximos pasos
 
-1. Favicon: hoy es un recorte de 150×149 del logo (33 KB) y el ícono de 192 px es el logo apaisado de 337×149. Conviene diseñar íconos cuadrados propios (32, 180 y 512 px).
-2. Verificar cada cambio en las tres versiones, en escritorio y móvil, antes de publicarlo desde `main`.
+1. Verificar cada cambio en las tres versiones, en escritorio y móvil, antes de publicarlo desde `main`.
